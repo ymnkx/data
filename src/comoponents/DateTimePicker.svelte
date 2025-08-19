@@ -75,7 +75,7 @@
       </div>
       <div class="button">
         <button class="setting-button" onclick={toggleSettingMode}>
-          {isSettingMode ? 'キャンセル' : '設定'}
+          {isSettingMode ? 'Cancel' : 'Set'}
         </button>
       </div>
     </div>
