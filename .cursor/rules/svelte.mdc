@@ -1,0 +1,8 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+
+- コンポーネントの作成には `svelte` を使用してください。
+- `svele` はバージョン５を使用し、Runes を使って書いてください。

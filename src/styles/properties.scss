@@ -1,0 +1,15 @@
+:root {
+  --spacing-2xs: 1px;
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.25rem;
+  --spacing-xlg: 2rem;
+  --plate-radius: var(--spacing-xlg);
+  --plate-spacing: var(--spacing-xs);
+
+  --color-gray-0: #000;
+  --color-gray-1000: #ffffff;
+  --color-surface: var(--color-gray-1000);
+  --color-background: var(--color-gray-0);
+}
